@@ -7,3 +7,15 @@
 //
 // Если пользователь передаёт в функцию неверные данные, то функция
 // должна возвратить -1.
+
+#include "logic.h"
+int count_negative(int size, int array[]) {
+	int count = 0;
+	for (int i = 0; i < size; i++)
+	{
+		if (array[i] <= 0) {
+			count++;
+		}
+	}
+	return count;
+}
